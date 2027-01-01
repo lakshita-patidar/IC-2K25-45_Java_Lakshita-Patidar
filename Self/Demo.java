@@ -9,7 +9,7 @@ class Box {
     }
 }
 
-class Demo {
+class CalculateVolume {
     public static void main(String args[]) {
         Box b1 = new Box();
         b1.height = 10;
